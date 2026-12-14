@@ -1,0 +1,13 @@
+{
+  "nome": "Assembleia de Deus Casa do Rei",
+  "nomeCurto": "Casa do Rei",
+  "lema": "Palavra | Louvor | Presença",
+  "endereco": "Rua Maranhense, ao lado da garagem da prefeitura",
+  "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Maranhense",
+  "instagram": "https://www.instagram.com/a.d_casadorei/",
+  "cultos": [
+    { "dia": "Terça-feira", "hora": "19:00", "nome": "Culto de Doutrina" },
+    { "dia": "Sexta-feira", "hora": "19:00", "nome": "Culto de Oração" },
+    { "dia": "Domingo", "hora": "18:00", "nome": "Culto de Celebração" }
+  ]
+}
