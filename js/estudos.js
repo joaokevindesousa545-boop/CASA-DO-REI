@@ -2,9 +2,10 @@
 const ESTUDOS = [
 {
 id: 'pneumatologia',
-icone: '🔥',
-titulo: 'Pneumatologia: os 9 dons espirituais',
-resumo: '1 Coríntios 12.8-10, dom por dom, e a diferença entre curas e maravilhas',
+icone: 'fogo',
+tituloCurto: 'Pneumatologia',
+titulo: 'Pneumatologia',
+resumo: 'Os 9 dons espirituais',
 conteudo: `
 <span class="rotulo">Pneumatologia</span>
 <h1>Os Nove Dons Espirituais</h1>
@@ -12,7 +13,6 @@ conteudo: `
 
 <div class="destaque"><strong>Pneumatologia</strong> vem do grego <em>pneuma</em> (Espírito, sopro) e <em>logos</em> (estudo). É a parte da teologia que estuda a pessoa e a obra do Espírito Santo.</div>
 
-<h2>Índice</h2>
 <ul class="indice">
   <li>O contexto de Corinto</li>
   <li>O que são os dons espirituais</li>
